@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Долгополов Олег · Dolgopolov_HTML2</title>
+  <style>
+    body { margin: 6vh auto; padding: 0 5%; max-width: 820px; font: 18px/1.5 Georgia, serif; color: #172950; }
+    h1 { font-size: clamp(32px,5vw,46px); line-height: 1.2; }
+    a { color: #164eb5; text-underline-offset: 4px; }
+    button, .contact { background: #193e80; color: white; padding: 10px 20px; border: none; border-radius: 6px; font: inherit; text-decoration: none; cursor: pointer; }
+    h1 span { display:block; font-size:22px; margin-top:12px; }
+    ul { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:24px; align-items:center; }
+    details { margin-top:36px; border-top:1px solid #becce1; padding-top:20px; }
+    summary { font-size:24px; font-weight:bold; cursor:pointer; }
+    div { overflow:auto; }
+    table { margin:18px auto; border-collapse:collapse; width:100%; font:16px/1.5 Arial,sans-serif; }
+    th, td { text-align:center; vertical-align:middle; padding:12px; border:1px solid #c8d5e7; }
+    th { background:#edf3fc; }
+    thead th { background:#193e80; color:white; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Долгополов Олег <span>4-й курс · Прикладная информатика</span></h1>
+  <p>Я учусь в <a href="https://kemsu.ru/">Кемеровском государственном университете</a>.</p>
+  <p>Мой уровень подготовки — средний. Планирую окончить университет в 2028 году.</p>
+  <ul>
+    <li>👋 <a href="https://vk.ru/oleg112002">ВКонтакте</a></li>
+    <li><a class="contact" href="contact_me.html">Contact me</a></li>
+  </ul>
+  <details open>
+    <summary>Сравнение сред разработки (IDE)</summary>
+    <div>
+      <table aria-label="Сравнение IDE">
+        <thead>
+          <tr><th scope="col">Критерий</th><th scope="col">PyCharm</th><th scope="col">IntelliJ IDEA</th><th scope="col">Eclipse IDE</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Разработчик</th><td>JetBrains</td><td>JetBrains</td><td>Сообщество Eclipse</td></tr>
+          <tr><th scope="row">Основные языки</th><td>Python</td><td>Java, Kotlin</td><td>Java, C/C++ (CDT)</td></tr>
+          <tr><th scope="row">Пример проекта</th><td>Анализ данных</td><td>Сервис на Kotlin</td><td>Программа на C++</td></tr>
+          <tr><th scope="row">Тестирование</th><td>pytest</td><td>JUnit</td><td>JUnit</td></tr>
+          <tr><th scope="row">Отладчик</th><td>Есть</td><td>Есть</td><td>Есть</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+</main>
+</body>
+</html>
