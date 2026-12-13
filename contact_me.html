@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact me · Dolgopolov_HTML2</title>
+  <style>
+    body { margin: 6vh auto; padding: 0 5%; max-width: 820px; font: 18px/1.5 Georgia, serif; color: #172950; }
+    h1 { font-size: clamp(32px,5vw,46px); line-height: 1.2; }
+    a { color: #164eb5; text-underline-offset: 4px; }
+    button, .contact { background: #193e80; color: white; padding: 10px 20px; border: none; border-radius: 6px; font: inherit; text-decoration: none; cursor: pointer; }
+    main { max-width:540px; margin:auto; }
+    form { display:grid; gap:8px; }
+    input:not([type=radio]) { font:inherit; border:1px solid #879bbc; border-radius:5px; padding:8px; margin-bottom:8px; min-width:0; }
+    button { margin-top:12px; }
+    output { color:#156348; }
+  </style>
+</head>
+<body>
+<main>
+  <a href="index.html">← На главную</a>
+  <h1>Contact me</h1>
+  <p>Учебная форма. Все поля обязательны. Данные остаются в браузере.</p>
+  <!-- action задаёт адрес обработчика. В учебной версии отправку отменяем. -->
+  <form action="contact_me.html" method="post" onsubmit="event.preventDefault(); this.querySelector('output').value='Проверка пройдена. Данные не отправлены.'" oninput="this.querySelector('output').value=''">
+    <label for="surname">Фамилия</label>
+    <input id="surname" name="surname" type="text" autocomplete="family-name" required>
+    <label for="first">Имя</label>
+    <input id="first" name="first" type="text" autocomplete="given-name" required>
+    <label for="email">Электронная почта</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="phone">Номер телефона</label>
+    <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+79991234567" pattern="[+]?[0-9]{7,15}" title="От 7 до 15 цифр без пробелов, в начале допустим плюс" required>
+    <!-- Вложенное поле связано с подписью без атрибута for. -->
+    <label><input type="radio" name="consent" value="yes" required> Согласен на обработку персональных данных</label>
+    <button type="submit">Отправить</button>
+    <output aria-live="polite"></output>
+  </form>
+</main>
+</body>
+</html>
